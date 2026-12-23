@@ -14,7 +14,7 @@ npm run build
 npm run preview
 ```
 
-`npm test` checks search destinations, spoiler rendering, share previews, and the imported forum content. The production build also creates Markdown downloads and reader pages with Discord previews. Use the preview server to test those generated pages.
+`npm test` checks search destinations, spoiler rendering, share previews, and the imported forum content. The production build also creates Markdown downloads, a plain list of them at `/llms.txt` for AI tools and other readers without JavaScript, and reader pages with Discord previews. Use the preview server to test those generated pages.
 
 ## Updating content
 

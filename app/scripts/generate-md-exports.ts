@@ -1,6 +1,6 @@
 /**
  * Post-build script: generates topic Markdown and shareable HTML metadata pages.
- * Output: Markdown exports, reader pages with metadata, and legacy share redirects.
+ * Output: Markdown exports, their list at /llms.txt, reader pages with metadata, and legacy share redirects.
  *
  * These are served as real URLs, e.g.:
  *   https://aurora4x-docs.vercel.app/current/aether-rifts.md
@@ -14,6 +14,7 @@ import { mergeTopicContent } from '../src/utils/mergeContent'
 import { buildTopicMarkdown } from '../src/utils/exportMarkdown'
 import { buildSharePages, renderReaderPage, type SharePage } from './share-preview'
 import { shareSiteOrigin } from './discord-embed'
+import { buildTopicList, type ListedTopic } from './topic-list'
 
 const DIST = path.resolve(import.meta.dirname, '..', 'dist')
 const DOCS = path.resolve(import.meta.dirname, '..', 'public', 'docs')
@@ -50,6 +51,7 @@ const unreleasedVersions = new Set(
 fs.mkdirSync(OUT, { recursive: true })
 
 let count = 0
+const listed: ListedTopic[] = []
 let shareCount = 0
 function writeSharePages(pages: SharePage[]) {
   for (const page of pages) {
@@ -83,6 +85,7 @@ for (const topic of manifest.topics) {
   const outFile = path.join(OUT, `${topic.id}.md`)
   fs.writeFileSync(outFile, md, 'utf-8')
   count++
+  listed.push({ topic, sections: merged })
 
   writeSharePages(buildSharePages('current', topic, merged.map(section => ({
     ...section,
@@ -101,6 +104,8 @@ for (const topic of manifest.topics) {
   }
 }
 
-console.log(`Generated ${count} .md exports in dist/current/`)
+fs.writeFileSync(path.join(DIST, 'llms.txt'), buildTopicList(manifest.categories, listed, SITE_ORIGIN), 'utf-8')
+
+console.log(`Generated ${count} .md exports in dist/current/ and their list in dist/llms.txt`)
 console.log(`Generated ${shareCount} share preview pages in dist/share/`)
 console.log(`Generated ${shareCount} reader pages with previews in dist/current/ and dist/changelog/`)
