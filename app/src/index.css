@@ -191,6 +191,8 @@ body {
   font-family: var(--font-display); font-weight: 600; color: var(--aurora-accent);
   font-size: 1.15em; display: block; margin-top: 2em; margin-bottom: 0.5em;
 }
+.article-body h3 { font-family: var(--font-display); font-weight: 600; color: var(--aurora-accent); margin: 1.6em 0 0.4em; }
+.article-body h3 + h3 { margin-top: 0; }
 .article-body p + p { margin-top: 1em; }
 .article-body a { color: var(--aurora-accent); text-decoration: none; border-bottom: 1px solid var(--aurora-accent-dim); transition: border-color 0.2s; }
 .article-body a:hover { border-bottom-color: var(--aurora-accent); }
