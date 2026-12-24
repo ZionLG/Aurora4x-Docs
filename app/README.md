@@ -18,7 +18,7 @@ npm run preview
 
 ## Updating content
 
-Follow [CONTENT_UPDATES.md](CONTENT_UPDATES.md). The v3.0.0 source is the forum topic formerly named v2.8.0 and was released November 1, 2026. The archive also includes v3.1.0, released November 3, 2026. Existing version and renamed-section bookmarks are normalized in `src/utils/shareLinks.ts`.
+Follow [CONTENT_UPDATES.md](CONTENT_UPDATES.md). The v3.0.0 source is the forum topic formerly named v2.8.0 and was released November 1, 2026. The archive also includes every later release up to v3.3.1 (November 14, 2026) and the unreleased v3.4.0 notes, shown as Planned. Existing version and renamed-section bookmarks are normalized in `src/utils/shareLinks.ts`.
 
 ## Reader controls
 

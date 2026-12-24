@@ -1,0 +1,123 @@
+{
+  "source": "https://aurora4x.com/t/version-3-4-0-patch-notes-unreleased/1444",
+  "title": "Version 3.4.0 Patch Notes - Unreleased",
+  "version": "3.4.0",
+  "unreleased": true,
+  "releasedOn": null,
+  "retrievedAt": "2026-12-24T22:38:21.856Z",
+  "latestSourceUpdate": "2026-12-24T01:00:26.699Z",
+  "postCount": 21,
+  "sectionCount": 22,
+  "skippedSystemPostNumbers": [
+    2
+  ],
+  "markdownSha256": "cdf6e0e78cb36475253d27c3ae54f2ebcd64c219e405a91863a85899b4e2f25b",
+  "posts": [
+    {
+      "id": 9100,
+      "number": 1,
+      "updatedAt": "2026-12-24T01:00:26.699Z"
+    },
+    {
+      "id": 9210,
+      "number": 3,
+      "updatedAt": "2026-11-16T13:27:48.076Z"
+    },
+    {
+      "id": 9685,
+      "number": 4,
+      "updatedAt": "2026-11-24T00:10:59.105Z"
+    },
+    {
+      "id": 9867,
+      "number": 5,
+      "updatedAt": "2026-11-27T00:04:20.620Z"
+    },
+    {
+      "id": 9889,
+      "number": 6,
+      "updatedAt": "2026-11-27T15:51:45.853Z"
+    },
+    {
+      "id": 9925,
+      "number": 7,
+      "updatedAt": "2026-12-01T10:51:58.037Z"
+    },
+    {
+      "id": 9927,
+      "number": 8,
+      "updatedAt": "2026-11-28T14:14:51.699Z"
+    },
+    {
+      "id": 10100,
+      "number": 9,
+      "updatedAt": "2026-12-01T11:21:24.788Z"
+    },
+    {
+      "id": 10107,
+      "number": 10,
+      "updatedAt": "2026-12-01T15:00:02.000Z"
+    },
+    {
+      "id": 10125,
+      "number": 11,
+      "updatedAt": "2026-12-16T13:59:11.951Z"
+    },
+    {
+      "id": 10126,
+      "number": 12,
+      "updatedAt": "2026-12-01T18:47:13.394Z"
+    },
+    {
+      "id": 10166,
+      "number": 13,
+      "updatedAt": "2026-12-03T16:06:05.956Z"
+    },
+    {
+      "id": 10386,
+      "number": 14,
+      "updatedAt": "2026-12-06T14:11:59.932Z"
+    },
+    {
+      "id": 10718,
+      "number": 15,
+      "updatedAt": "2026-12-15T18:04:20.014Z"
+    },
+    {
+      "id": 10736,
+      "number": 16,
+      "updatedAt": "2026-12-16T11:23:32.668Z"
+    },
+    {
+      "id": 10753,
+      "number": 17,
+      "updatedAt": "2026-12-16T16:54:42.701Z"
+    },
+    {
+      "id": 10804,
+      "number": 18,
+      "updatedAt": "2026-12-18T11:03:48.296Z"
+    },
+    {
+      "id": 10874,
+      "number": 19,
+      "updatedAt": "2026-12-19T14:55:39.101Z"
+    },
+    {
+      "id": 10893,
+      "number": 20,
+      "updatedAt": "2026-12-19T20:10:52.765Z"
+    },
+    {
+      "id": 10929,
+      "number": 21,
+      "updatedAt": "2026-12-20T20:22:04.300Z"
+    },
+    {
+      "id": 11007,
+      "number": 22,
+      "updatedAt": "2026-12-23T16:45:11.226Z"
+    }
+  ],
+  "linkedPosts": []
+}

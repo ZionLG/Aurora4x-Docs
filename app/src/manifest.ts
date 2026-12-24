@@ -37,6 +37,10 @@ export interface DocsManifest {
 
 export const manifest: DocsManifest = {
   versions: [
+    { version: "3.4.0", label: "v3.4.0 — Unreleased", date: "", file: "v3.4.0/01-patch-notes.md", unreleased: true },
+    { version: "3.3.1", label: "v3.3.1 — Minor Update", date: "2026-11-14", file: "v3.3.1/01-patch-notes.md" },
+    { version: "3.3.0", label: "v3.3.0 — Update", date: "2026-11-10", file: "v3.3.0/01-patch-notes.md" },
+    { version: "3.2.0", label: "v3.2.0 — Minor Update", date: "2026-11-05", file: "v3.2.0/01-patch-notes.md" },
     { version: "3.1.0", label: "v3.1.0 — Update", date: "2026-11-03", file: "v3.1.0/01-patch-notes.md" },
     { version: "3.0.0", label: "v3.0.0 — Major Update", date: "2026-11-01", file: "v3.0.0/01-patch-notes.md" },
     { version: "2.7.0", label: "v2.7.0 — Major Update", date: "2025-10-30", file: "v2.7.0/01-patch-notes.md" },
@@ -441,11 +445,11 @@ export const manifest: DocsManifest = {
     "Popup Menu Fix": { topic: "user-interface", after: "Tactical Map Popup Menu" },
     "Species Temperature Display Fix": { topic: "user-interface", after: "Race Comparison Window" },
     "SM Fill Ship Fix": { topic: "user-interface", after: "Save Button" },
+    "Fleet Window Selection Fix": { topic: "user-interface", after: "Survey Site List" },
     "Galactic Map Position Fix": { topic: "user-interface", after: "Survey Site List" },
     "Turret Research Project Fix": { topic: "user-interface", after: "Survey Site List" },
     "Non-Active Research Fix": { topic: "user-interface", after: "Survey Site List" },
     "Alt-F4 Hot Key Fix": { topic: "user-interface", after: "Survey Site List" },
-    "Fleet Window Selection Fix": { topic: "user-interface", after: "Survey Site List" },
     "Hot Keys": { topic: "user-interface", after: "Survey Site List" },
     "Faster Save": { topic: "user-interface", after: "Survey Site List" },
     "UI Display Improvements": { topic: "user-interface", after: "Linked Windows" },
@@ -1083,9 +1087,91 @@ export const manifest: DocsManifest = {
       { topic: "user-interface", after: "Expanded Context Menu" },
     ],
     "Naval Organization OOB Charts": { topic: "naval-organization", after: "Copy Naval Admin" },
+
+    // v3.2.0 sections
+    "v3.2.0 Bug Fixes": { topic: "user-interface", after: "v3.1.0 Bug Fixes", kind: "bugfix" },
+    "v3.2.0 Minor Changes": [
+      { topic: "user-interface", after: "v3.2.0 Bug Fixes" },
+      { topic: "systems-and-bodies", after: "Random Wrecks" },
+    ],
+    "v3.2.0 Database Changes": { topic: "user-interface", after: "v3.2.0 Minor Changes" },
+
+    // v3.3.0 sections
+    "v3.3.0 Bug Fixes": { topic: "user-interface", after: "v3.2.0 Database Changes", kind: "bugfix" },
+    "v3.3.0 Minor Changes": { topic: "user-interface", after: "v3.3.0 Bug Fixes" },
+    "v3.3.0 Database Changes for Manual Update": { topic: "user-interface", after: "v3.3.0 Minor Changes" },
+    "Change to 64-bit": { topic: "user-interface" },
+    "System Body Visuals": [
+      { topic: "systems-and-bodies" },
+      { topic: "user-interface" },
+    ],
+
+    // v3.3.1 sections
+    "v3.3.1 Bug Fixes": { topic: "user-interface", after: "v3.3.0 Database Changes for Manual Update", kind: "bugfix" },
+    "v3.3.1 Minor Changes": { topic: "user-interface", after: "v3.3.1 Bug Fixes" },
+    "Terraforming and Dominant Terrain": [
+      { topic: "terraforming" },
+      { topic: "systems-and-bodies", after: "New Terrain Types" },
+    ],
+
+    // v3.4.0 sections (unreleased): add them beside current rules, never as replacements
+    "v3.4.0 Bug Fixes": { topic: "user-interface", after: "v3.3.1 Minor Changes", kind: "bugfix" },
+    "v3.4.0 Minor Changes": { topic: "user-interface", after: "v3.4.0 Bug Fixes" },
+    "Black Hole Flyby Disaster Scenario": { topic: "new-game-setup", after: "Solar System Destruction Scenario" },
+    "Battle Sites": [
+      { topic: "ground-combat" },
+      { topic: "fleet-movement", after: "Partial Wreck Recovery" },
+    ],
+    "Ringed Gas Giants": [
+      { topic: "systems-and-bodies" },
+      { topic: "star-system-design" },
+    ],
+    "New Tactical Map Graphics": { topic: "user-interface" },
+    "Classic Icons": { topic: "user-interface" },
+    "Missile Losses to Point Defence": [
+      { topic: "missiles-and-launchers" },
+      { topic: "combat-mechanics" },
+    ],
+    "Galactic Map Distances": { topic: "user-interface" },
+    "Survey Report": [
+      { topic: "systems-and-bodies" },
+      { topic: "user-interface" },
+    ],
+    "System Generation Changes": [
+      { topic: "systems-and-bodies" },
+      { topic: "star-system-design" },
+    ],
+    "Sol System Updates": { topic: "systems-and-bodies" },
+    "Random Threats": [
+      { topic: "new-game-setup" },
+      { topic: "alien-races" },
+    ],
+    "Randomised Spoiler Start Times": [
+      { topic: "new-game-setup" },
+      { topic: "alien-races" },
+    ],
+    "New Race Pictures": { topic: "alien-races", after: "Alien Race Portraits" },
+    "Intelligence Report": { topic: "intelligence-gathering" },
+    "Follow Orders Through Jump Points": { topic: "fleet-movement", after: "Fleet Order Templates" },
+    "New Ship and Station Pictures": [
+      { topic: "ship-components" },
+      { topic: "space-stations" },
+    ],
+    "New Galactic Map": { topic: "user-interface" },
+    "Grid Size Change": { topic: "user-interface" },
+    "Galactic Map - Automated Rearrange": { topic: "user-interface" },
+    "Class Templates: Export, Import and Redesign": { topic: "ship-components", after: "Ship Class Templates" },
   },
 
   versionTopics: {
+    "3.4.0": [
+      "alien-races", "combat-mechanics", "fleet-movement", "ground-combat", "intelligence-gathering",
+      "missiles-and-launchers", "new-game-setup", "ship-components", "space-stations", "star-system-design",
+      "systems-and-bodies", "user-interface",
+    ],
+    "3.3.1": ["systems-and-bodies", "terraforming", "user-interface"],
+    "3.3.0": ["systems-and-bodies", "user-interface"],
+    "3.2.0": ["systems-and-bodies", "user-interface"],
     "3.1.0": ["civilians", "fleet-movement", "ground-forces", "naval-organization", "user-interface"],
     "3.0.0": [
       "aether-rifts", "alien-races", "civilians", "colonies", "combat-mechanics", "crew-and-commanders", "diplomacy",

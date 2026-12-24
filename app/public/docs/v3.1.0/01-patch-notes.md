@@ -1,6 +1,6 @@
 **v3.1.0 Bug Fixes**
 
-[Source: Aurora forum, post 1](https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268/1)
+[Source: Aurora forum, post 1](https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268/1)
 
 *   Fixed a problem where the Create Colony button on the System View window doesn’t work in new games without a restart.
 *   Fixed a problem with temperature dampening for moons.
@@ -16,7 +16,7 @@
 
 **Idle Civilian Shipping**
 
-[Source: Aurora forum, post 3](https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268/3)
+[Source: Aurora forum, post 3](https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268/3)
 
 In v3.0, if a civilian freighter or colony ship cannot find orders, it will cease checking until after the next construction phase.
 
@@ -26,7 +26,7 @@ If there are no populated colonies in the same system, it will find the closest 
 
 **Ground Unit Projects**
 
-[Source: Aurora forum, post 4](https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268/4)
+[Source: Aurora forum, post 4](https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268/4)
 
 Ground Unit Projects are an alternative way to develop race-designed ground unit classes, rather than using research facilities. They work in the same way as Engineering Projects (for components) and Ordnance Projects (for missiles).
 
@@ -47,7 +47,7 @@ Ground Unit Projects simulate an engineering-led, trial-and-error process to dev
 
 **Context Menu Waypoints**
 
-[Source: Aurora forum, post 5](https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268/5)
+[Source: Aurora forum, post 5](https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268/5)
 
 The context menu on the tactical map now includes an option to create a waypoint.
 
@@ -63,7 +63,7 @@ You can also just click in empty space and create a waypoint.
 
 **Naval Organization OOB Charts**
 
-[Source: Aurora forum, post 6](https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268/6)
+[Source: Aurora forum, post 6](https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268/6)
 
 I have added Naval order of battle charts to v3.1. These function in a similar way to the ground OOB charts.
 

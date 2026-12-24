@@ -1,0 +1,23 @@
+{
+  "source": "https://aurora4x.com/t/aurora-v3-2-0-patch-notes-november-5th-2026/1302",
+  "title": "Aurora v3.2.0 Patch Notes - November 5th 2026",
+  "version": "3.2.0",
+  "unreleased": false,
+  "releasedOn": "2026-11-05",
+  "retrievedAt": "2026-12-24T22:36:46.611Z",
+  "latestSourceUpdate": "2026-11-09T10:15:58.391Z",
+  "postCount": 1,
+  "sectionCount": 3,
+  "skippedSystemPostNumbers": [
+    2
+  ],
+  "markdownSha256": "e9df0ed5a18cb70deacb3ea86edcbe2d37c47d2c8afa0d3954195e743b060eaa",
+  "posts": [
+    {
+      "id": 8240,
+      "number": 1,
+      "updatedAt": "2026-11-09T10:15:58.391Z"
+    }
+  ],
+  "linkedPosts": []
+}
