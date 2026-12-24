@@ -1,22 +1,22 @@
 {
-  "source": "https://aurora4x.com/t/aurora-v3-1-0-3rd-november-2026/1268",
-  "title": "Aurora v3.1.0 - 3rd November 2026",
+  "source": "https://aurora4x.com/t/aurora-v3-1-0-patch-notes-november-3rd-2026/1268",
+  "title": "Aurora v3.1.0 Patch Notes - November 3rd 2026",
   "version": "3.1.0",
   "unreleased": false,
   "releasedOn": "2026-11-03",
-  "retrievedAt": "2026-11-03T13:36:22.604Z",
-  "latestSourceUpdate": "2026-11-03T13:06:23.877Z",
+  "retrievedAt": "2026-12-24T22:36:46.601Z",
+  "latestSourceUpdate": "2026-11-10T12:03:03.793Z",
   "postCount": 5,
   "sectionCount": 5,
   "skippedSystemPostNumbers": [
     2
   ],
-  "markdownSha256": "885cdeb450ddd25c7e1ac7e0ebca90b45005c1fbe20d63e7dfe1edc2e26cedea",
+  "markdownSha256": "51af04b8a2467acd49021432aeb39c77d811a45b325c174283ccd0672f2a110e",
   "posts": [
     {
       "id": 8055,
       "number": 1,
-      "updatedAt": "2026-11-03T13:06:23.877Z"
+      "updatedAt": "2026-11-10T12:03:03.793Z"
     },
     {
       "id": 8093,
@@ -38,5 +38,6 @@
       "number": 6,
       "updatedAt": "2026-11-03T11:35:17.237Z"
     }
-  ]
+  ],
+  "linkedPosts": []
 }

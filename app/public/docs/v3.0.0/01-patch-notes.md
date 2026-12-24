@@ -861,7 +861,7 @@ When you change the interrupt status of an event, or restore events to their def
 
 _I’ve used this particular save behaviour to avoid any form of catastrophic error wiping out the events table and corrupting the database. For tables like ship or system body, I remove all the data in the table, then save the data from the game. Any serious error affects only that game. Events is a static table with data that applies to every game, so in this case I am just changing a single 0/1 value in a row and doing it immediately._
 
-_I have been considering this change for a while, but was prompted into action by clicking through ten minutes of 5-second increments, due to an 800-ton ship with a single 10cm railgun attacking a 160,000-ton armoured troop transport. It still hasn’t penetrated the armour, so its time to turn off the interrupts_ ![:slight_smile:](https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15 ":slight_smile:")
+_I have been considering this change for a while, but was prompted into action by clicking through ten minutes of 5-second increments, due to an 800-ton ship with a single 10cm railgun attacking a 160,000-ton armoured troop transport. It still hasn’t penetrated the armour, so its time to turn off the interrupts_
 
 **No Short Increments for NPR vs NPR Interceptions**
 
@@ -1250,7 +1250,7 @@ _**Notes**_
 
 _The ‘average’ between perihelion and aphelion temperatures is not the same as the semi-major axis (circular orbit) temperature, because the effect of solar luminosity on planetary temperature does not change at a linear rate as distance increases. I only mention this here in case someone tries to calculate the effect of dampening and it appears to be slightly different than they expected._
 
-_There are some minor edge cases where the atmospheric pressure might change as a result of the dampening and therefore change greenhouse factors, but I decided to ignore it - because it ends up being a circular problem, it has no effect in the vast majority of cases and no one will notice anyway ![:slight_smile:](https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15 ":slight_smile:")_
+_There are some minor edge cases where the atmospheric pressure might change as a result of the dampening and therefore change greenhouse factors, but I decided to ignore it - because it ends up being a circular problem, it has no effect in the vast majority of cases and no one will notice anyway_
 
 **Jump Point Buoy Icons**
 

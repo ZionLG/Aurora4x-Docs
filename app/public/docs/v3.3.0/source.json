@@ -1,0 +1,40 @@
+{
+  "source": "https://aurora4x.com/t/aurora-v3-3-0-patch-notes-november-10th-2026/1335",
+  "title": "Aurora v3.3.0 Patch Notes - November 10th 2026",
+  "version": "3.3.0",
+  "unreleased": false,
+  "releasedOn": "2026-11-10",
+  "retrievedAt": "2026-12-24T22:36:46.902Z",
+  "latestSourceUpdate": "2026-11-10T12:02:37.747Z",
+  "postCount": 3,
+  "sectionCount": 5,
+  "skippedSystemPostNumbers": [
+    2
+  ],
+  "markdownSha256": "6f1905b2ab9d40c4bd2816692ba7492969d74c4466c559faec2f571664b1a4ec",
+  "posts": [
+    {
+      "id": 8421,
+      "number": 1,
+      "updatedAt": "2026-11-10T12:02:37.747Z"
+    },
+    {
+      "id": 8651,
+      "number": 3,
+      "updatedAt": "2026-11-09T16:39:24.342Z"
+    },
+    {
+      "id": 8669,
+      "number": 4,
+      "updatedAt": "2026-11-09T21:47:09.530Z"
+    }
+  ],
+  "linkedPosts": [
+    {
+      "fromPost": 4,
+      "source": "https://aurora4x.com/t/system-body-visuals/1371",
+      "id": 8660,
+      "updatedAt": "2026-11-09T21:49:12.125Z"
+    }
+  ]
+}

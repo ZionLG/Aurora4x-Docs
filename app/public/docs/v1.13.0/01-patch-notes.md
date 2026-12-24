@@ -300,7 +300,11 @@ In v1.13, Railguns have an extra design option that allow them to operate with a
 - Size is reduced by 22.5% of original size for every shot less than 4. 4 = 100%, 3 = 77.5%, 2 = 55%, 1 = 32.5%.
 - The cost formula remains unchanged. As this is affected by power requirements and recharge rate, reduced shot railguns will be correspondingly cheaper.
 
+Here are three different versions of a 20cm railgun (capacitor tech is 4).
+
 ![image](https://canada1.discourse-cdn.com/flex011/uploads/aurora4x/original/1X/ec1d160459b645baf9d84f2b86d6e292c3a81924.png)
+
+Here are some 10cm railgun examples. The reduced-shot 10cm railguns have a lower per-shot cost (due to minimal power requirements and the new capacitors) but a higher per-shot size requirement.
 
 ![image](https://canada1.discourse-cdn.com/flex011/uploads/aurora4x/original/1X/60034f41e68e5c865e70fedfdd5fe7c541229aac.png)
 
@@ -371,7 +375,7 @@ v1.13 introduces a third type of shipyard, known as a Repair Yard.
 - Repair Yards cannot be tooled for construction and therefore cannot conduct refits either.
 - They can repair or scrap any ship up to their capacity.
 
-Note that as Repair Yards are upgraded like commercial shipyards, they are faster and cheaper to construct than a naval shipyard with the same capacity. They provide a much cheaper option for military repair capacity, allowing naval shipyards to focus on construction.
+Note that as Repair Yards are upgraded like commercial shipyards, they are faster and cheaper to construct than a naval shipyard with the same capacity. They provide a much cheaper option for military repair capacity, allowing naval shipyards to focus on construction. The cost of a specific ship repair will remain the same in all types of shipyard.
 
 **Fire At Will**
 
@@ -379,13 +383,13 @@ A new Fire At Will option allows ships to reduce fire delays by half, at the exp
 
 When the order is given, each fire control is assigned a random target. Each ship is then assigned a fire delay with a modifier of -50% vs normal. This fire delay will override any existing fire delay (even if the current delay is longer), except if the command is assigned to a specific fire control, in which case the new fire delay will only override any existing fire delay if the new delay is longer.
 
-Normal fire delays only apply once in an increment. For 'Fire-at-Will' fire delays, this does not apply and it is reset each time. This is to prevent someone using fire-at-will to reduce delay and then overriding with a specific target.
+Normal fire delays only apply once in an increment, so if you assign one fire control and then another the delay is only set once. For 'Fire-at-Will' fire delays, this does not apply and it is reset each time. This is to prevent someone using fire-at-will to reduce delay and then overriding with a specific target.
 
-For beam fire controls, the random target is selected using a weighting of average probable damage. Each weapon assigned to a fire control is checked against all potential targets, using chance to hit and damage at current range to determine average damage.
+For beam fire controls, the random target is selected using a weighting of average probable damage. Each weapon assigned to a fire control is checked against all potential targets, using chance to hit and damage at current range to determine average damage. The total average damage for those weapons is assigned to the target ship as a weighting for that fire control, then a target is randomly chosen.
 
 For missile fire control, the same random, weighted selection process is followed. In this case though, the weight is equal to the target size in HS divided by the target range in km. Only targets in range, including ECM, are checked.
 
-Fire at Will is intended for those situations where a fleet is ambushed and firing early is more important than coordinating fire with other ships.
+Fire at Will is intended for those situations where a fleet is ambushed and firing early is more important than coordinating fire with other ships. Each ship chooses its own targets regardless of the targets of other friendly ships.
 
 **Random Second Stage Targeting**
 
@@ -422,7 +426,7 @@ The Export Colours button allows you to export the event colours of the currentl
 
 A new Export Medals button on the Events window allows you to export the medals and associated medal conditions of the currently selected race.
 
-The file will be a CSV with six values for each medal: Name, Description, Abbreviation, Points, Multiple Awards (Y/N), and File Name for Medal Image. All IDs for conditions associated with the medal will be added to the same row.
+The file will be a CSV with six values for each medal: Name, Description, Abbreviation, Points, Multiple Awards (Y/N), and File Name for Medal Image. All IDs for conditions associated with the medal will be added to the same row. These IDs can be found in DIM\_MedalCondition.
 
 This file can be used for subsequent import to a different race, including races in other games.
 
@@ -433,6 +437,8 @@ Ordinal Numbers for ground formations will increment on a per-template basis rat
 A new checkbox entitled 'Use Roman' will use a Roman numeral suffix rather than an Arabic numeral prefix. So the infantry would be Infantry Regiment I, Infantry Regiment II, etc.
 
 The numbering for both Arabic and Roman will be used for multiple formations in Instant Build.
+
+You can change between Arabic and Roman mid-game but this will not affect any existing formations.
 
 As Roman Numerals do not work well with alphabetical order, there is a new 'Sort Creation' option on the Ground Design and Economics windows which will sort any units using the same abbreviation in order of creation rather than alphabetical order.
 
@@ -445,7 +451,11 @@ For Missiles and non-STO Ground Units, the Development Cost has been changed to:
 For the following components, the Development Cost has been changed to: SQRT(Cost \* 5000):
 Active Sensors, Beam Fire Controls, CIWS, Cloaks, EM Sensors, Engines, Fighter Pods Bays, Gauss Cannon, Jump Engines, Lasers, Magazines, Meson Cannon, Microwaves, Missile Fire Controls, Missile Launchers, Particle Beams, Plasma Carronades, Power Plants, Railguns, Shield Generators, STO Ground Units, Thermal Sensors, Turrets.
 
-In general, components with a build cost of 50 will have the same development cost as before, while more expensive components will be cheaper to develop and vice versa.
+In general, components with a build cost of 50 will have the same development cost as before, while more expensive components will be cheaper to develop and vice versa. For example, the development cost of a 10BP component will increase from 100 RP to 224 RP while the development cost of a 1000BP component will decrease from 10,000 RP to 2,236 RP.
+
+For missiles, the breakeven point (at which development costs are the same) is a missile cost of 2.5 BP.
+
+For ground units the breakeven point is a cost of 10 BP. For example, the development cost of a minimal armour static HQ with 250,000 capacity will reduce from 5,012 RP to 1,583 RP.
 
 **Fleet Window UI Additions**
 

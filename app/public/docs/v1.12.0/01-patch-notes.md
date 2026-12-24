@@ -462,6 +462,8 @@ You can also flag a formation as 'Use for Replacements', in which case the Repla
 
 Over time, new ground units will be designed and will often be improved versions of existing designs. Therefore you can organise similar ground unit designs into Unit Series using a new tab for that purpose. To do so, just drag and drop from the list of non-assigned units to the desired Unit Series. Dropping on to the series name will place the unit at the top of the series. Dropping on to an existing unit in the series will place the dropped unit below the target unit. Dragging an assigned unit into empty space will remove it from a Unit Series.
 
-When replacements are required, the replacement process will use the Unit Series of each unit in the Replacement Template, rather than the actual unit. This means you don't have to update Replacement Templates when you create a new version of a build template with upgraded designs.
+When replacements are required, the replacement process will use the Unit Series of each unit in the Replacement Template, rather than the actual unit. For example, a formation built using Chimera MK IIs that still has that same original template will work down the Unit Series of the Chimera MK II, looking for the highest unit available. The Chimera MK IV would be the preferred option, followed by the MK III, etc. This means you don't have to update Replacement Templates when you create a new version of a build template with upgraded designs.
+
+You can still use the existing drag and drop functionality for manual replacements.
 
 ![image](https://canada1.discourse-cdn.com/flex011/uploads/aurora4x/original/1X/ca90dc85597e880063245f6edd53b544b6669703.png)

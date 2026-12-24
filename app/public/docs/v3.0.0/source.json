@@ -4,7 +4,7 @@
   "version": "3.0.0",
   "unreleased": false,
   "releasedOn": "2026-11-01",
-  "retrievedAt": "2026-11-03T13:35:49.729Z",
+  "retrievedAt": "2026-12-24T22:36:47.877Z",
   "latestSourceUpdate": "2026-11-01T21:53:58.942Z",
   "postCount": 64,
   "sectionCount": 68,
@@ -13,7 +13,7 @@
     38,
     39
   ],
-  "markdownSha256": "0c1ccc57fafe7ccb4f741d546807daeddce6240afa68f97fc6c960394797893b",
+  "markdownSha256": "38029b62f2e470e9f43f1889b90f4fc338f2953b5707b84fef27701d08ff56ee",
   "posts": [
     {
       "id": 268,
@@ -335,5 +335,6 @@
       "number": 68,
       "updatedAt": "2026-11-01T21:53:58.942Z"
     }
-  ]
+  ],
+  "linkedPosts": []
 }
