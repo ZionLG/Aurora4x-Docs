@@ -445,6 +445,7 @@ export const manifest: DocsManifest = {
     "Turret Research Project Fix": { topic: "user-interface", after: "Survey Site List" },
     "Non-Active Research Fix": { topic: "user-interface", after: "Survey Site List" },
     "Alt-F4 Hot Key Fix": { topic: "user-interface", after: "Survey Site List" },
+    "Fleet Window Selection Fix": { topic: "user-interface", after: "Survey Site List" },
     "Hot Keys": { topic: "user-interface", after: "Survey Site List" },
     "Faster Save": { topic: "user-interface", after: "Survey Site List" },
     "UI Display Improvements": { topic: "user-interface", after: "Linked Windows" },

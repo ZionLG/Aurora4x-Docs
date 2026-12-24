@@ -6,6 +6,10 @@ Fixed the ‘All Roads Lead to Sol’ bug for Random Stars. For v1.9.5 you can a
 
 Overhauls now working at deep space stations. Partial stations can no longer refuel or transfer ordnance.
 
+**Fleet Window Selection Fix**
+
+Fixed a bug that caused an error popup if time was advanced while the Fleet window was open with nothing selected.
+
 **Terraforming Fix**
 
 Changing the target atm on the Environment tab of the Economics window and then immediately closing the window did not save the atm value. Fixed now. Condensation will no longer take place at temperatures above 96C. Water Vapour will no longer disappear from the atmosphere for temperatures above 500C.
